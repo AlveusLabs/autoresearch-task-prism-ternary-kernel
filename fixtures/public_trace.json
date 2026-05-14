@@ -1,0 +1,10 @@
+{
+  "trace_id": "public-ternary-smoke-v1",
+  "quant_mode": "ternary",
+  "rows": 24,
+  "cols": 192,
+  "outputs": 96,
+  "seed": 20260514,
+  "repeats": 12
+}
+
